@@ -1,0 +1,6 @@
+id,year,month,element,day,temperature
+MX17004,2010,2,tmax,3,24.1
+MX17004,2010,3,tmax,10,34.5
+MX17004,2010,4,tmax,27,36.3
+MX17004,2010,5,tmax,27,33.2
+MX17004,2010,11,tmin,5,7.9
